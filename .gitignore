@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+env/
+venv/
+
+# Environment variable files
+.env
+
+# Local configuration files
+config.py
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs and system files
+*.log
+.DS_Store
